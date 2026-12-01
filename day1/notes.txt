@@ -1,0 +1,2 @@
+Day 1: Installed Ubuntu and Nginx
+Goal: Become a Cloud Engineer
